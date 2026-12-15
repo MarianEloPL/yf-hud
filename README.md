@@ -1,4 +1,6 @@
-# YF HUD 🚗
+<p align="center"><img src="docs/logo.svg" width="128" alt="Logo YF HUD"></p>
+
+# YF HUD
 
 **Zamień nieużywany smartfon w dedykowany komputer samochodowy.**
 
@@ -6,7 +8,21 @@ YF HUD to darmowa aplikacja na Androida, która zamienia starszy telefon w pozio
 
 Inspiracją do stworzenia aplikacji były urządzenia takie jak YanBox GTM 2. Jeśli masz już telefon z GPS, uchwyt i ładowarkę samochodową, możesz dać smartfonowi drugie życie. YF HUD działa bez abonamentu.
 
-**Wersja 0.7 · Android 10 lub nowszy · testowano na realme RMX3521 z Androidem 14**
+**[Pobierz APK 0.7-beta (48 MiB)](https://github.com/MarianEloPL/yf-hud/releases/download/v0.7-beta/YF-HUD-0.7-beta.apk)** · [Wydanie i suma SHA-256](https://github.com/MarianEloPL/yf-hud/releases/tag/v0.7-beta) · [Historia zmian](CHANGELOG.md) · [Plan rozwoju](ROADMAP.md)
+
+Android 10 lub nowszy. Wersje testowe sprawdzano na realme RMX3521 z Androidem 14.
+
+![Licznik podczas wyszukiwania sygnału GPS z pływającym oknem Yanosika po prawej](docs/hud.png)
+
+<details>
+<summary>Zobacz diagnostykę GPS i historię postoju</summary>
+
+![Panel GPS podczas oczekiwania na ustalenie pozycji, wersja 0.7](docs/gps.png)
+
+![Podsumowanie ostatniego postoju, wersja 0.6](docs/parking.png)
+
+Zrzuty pochodzą z wersji testowych. Pływający pasek po prawej należy do oddzielnie uruchomionego Yanosika.
+</details>
 
 ## ✨ Funkcje i obsługa
 
@@ -25,13 +41,15 @@ Z pomocą MacroDroid telefon może wybudzić ekran i uruchomić Yanosika oraz YF
 
 ## 📱 Pierwsze uruchomienie
 
-1. [Zbuduj aplikację na Windows](BUILD.md). Repozytorium zawiera kod źródłowy. Jeśli chcesz korzystać z limitów prędkości, przygotuj mapę przed budowaniem.
-2. Zainstaluj własny APK i przyznaj YF HUD dostęp do dokładnej lokalizacji podczas używania aplikacji. Włącz GPS i poczekaj na ustalenie pozycji na otwartej przestrzeni.
+1. Pobierz plik YF-HUD-0.7-beta.apk z [wydania na GitHubie](https://github.com/MarianEloPL/yf-hud/releases/tag/v0.7-beta). Otwórz go w telefonie. Jeżeli Android wymaga zgody na instalację z tego źródła, po instalacji możesz ją cofnąć.
+2. Otwórz YF HUD i przyznaj dostęp do dokładnej lokalizacji podczas używania aplikacji. Włącz GPS i poczekaj na ustalenie pozycji na otwartej przestrzeni.
 3. Opcjonalnie zainstaluj [Yanosika](https://play.google.com/store/apps/details?id=pl.neptis.yanosik.mobi.android&hl=pl) i skonfiguruj [automatyczny start w MacroDroid](AUTOMATYZACJA.md).
+
+Możesz też [zbudować aplikację w Windows](BUILD.md). APK podpisany lokalnym kluczem testowym nie przyjmie aktualizacji z kluczem publicznego wydania. Odinstalowanie usuwa lokalną historię postojów.
 
 ## 🗺️ Ograniczenia prędkości offline
 
-Instrukcja budowania mapy obejmuje województwa **zachodniopomorskie, pomorskie i lubuskie**.
+APK zawiera dane z 14 grudnia 2026 r. dla województw **zachodniopomorskiego, pomorskiego i lubuskiego**.
 
 Funkcja eksperymentalna. Znak pod prędkością pochodzi z lokalnej bazy OpenStreetMap. Przy przekroczeniu o 5–9 km/h obramowanie jest żółte, od 10 km/h czerwone. Kolory są umowne. Zawsze kieruj się znakami drogowymi.
 

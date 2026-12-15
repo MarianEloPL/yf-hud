@@ -4,6 +4,8 @@
 *.pem
 *.key
 *.apk
+*.apk.sha256
+*.dpapi
 *.idsig
 *.zip
 *.raw

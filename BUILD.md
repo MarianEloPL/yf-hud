@@ -29,3 +29,7 @@ Wynikiem jest hud/assets/roads.bin. Przed udostępnieniem własnej kompilacji ua
 ```
 
 Testy wymagają tylko JDK. Przy braku bazy pomijają kontrolę próbek mapy. Skrypt budujący tworzy hud/YF-HUD.apk i weryfikuje podpis. Jeżeli nie ma klucza hud/debug.jks, generuje lokalny klucz testowy z publicznie znanym hasłem. Nie używaj go do podpisywania publicznych wydań. Aktualizacja zainstalowanej aplikacji wymaga zgodnego podpisu.
+
+## Własne wydanie
+
+Polecenie `.\hud\build.ps1 -Release` wymaga pliku roads.bin oraz zmiennych środowiskowych YF_KEYSTORE (pełna ścieżka do magazynu z jednym kluczem) i YF_STOREPASS (hasło magazynu i klucza). Ustaw je wyłącznie w procesie budującym. Zachowaj klucz i hasło poza repozytorium. Skrypt weryfikuje podpis i wypisuje odcisk certyfikatu.
