@@ -37,6 +37,10 @@ Zrzuty pochodzą z wersji testowych. Pływający pasek po prawej należy do oddz
 
 ## ⚙️ Automatyzacja
 
+**[Pobierz 4 makra dla MacroDroid](https://github.com/MarianEloPL/yf-hud/releases/download/v0.7-beta/YF-HUD.category)** · [Import krok po kroku, zrzuty i test na postoju](AUTOMATYZACJA.md)
+
+Jeśli masz już makra YF, pomiń import. Pakiet zawiera całą kategorię „Mapy & Nawigacja”. Android rozpoznaje plik na telefonie testowym. Import na czystej instalacji czeka na potwierdzenie.
+
 Z pomocą MacroDroid telefon może wybudzić ekran i uruchomić Yanosika oraz YF HUD po włączeniu zapłonu, potrząśnięciu lub restarcie urządzenia. Po 5 minutach od odłączenia zasilania ekran może się wygasić. Reakcja na zapłon wymaga gniazda, które odcina zasilanie po wyłączeniu samochodu.
 
 ## 📱 Pierwsze uruchomienie
