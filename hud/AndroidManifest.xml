@@ -1,4 +1,4 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="pl.yfree.hud" android:versionCode="10" android:versionName="0.7-beta">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="pl.yfree.hud" android:versionCode="11" android:versionName="0.8-beta">
  <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="34"/>
  <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
  <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
@@ -6,5 +6,10 @@
  <application android:name=".PowerMonitor" android:allowBackup="false" android:icon="@mipmap/launcher" android:label="YF HUD" android:theme="@android:style/Theme.Material.NoActionBar">
  <activity android:name=".Hud" android:exported="true" android:screenOrientation="sensorLandscape" android:launchMode="singleTask" android:supportsPictureInPicture="true" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|uiMode">
  <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
- </activity></application>
+ </activity>
+ <service android:name=".DriveService" android:label="YF HUD – automatyzacja" android:exported="true" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+  <intent-filter><action android:name="android.accessibilityservice.AccessibilityService"/></intent-filter>
+  <meta-data android:name="android.accessibilityservice" android:resource="@xml/drive"/>
+ </service>
+ </application>
 </manifest>

@@ -24,6 +24,7 @@ public final class PowerMonitor extends Application {
         level=scale>0 && raw>=0?Math.round(raw*100f/scale):-1;
         status=state.getIntExtra(BatteryManager.EXTRA_STATUS,BatteryManager.BATTERY_STATUS_UNKNOWN);
         plugged=state.getIntExtra(BatteryManager.EXTRA_PLUGGED,0)!=0;
+        DriveService.battery(plugged);
         if(parking.observe(plugged,level,System.currentTimeMillis(),SystemClock.elapsedRealtime()))
             prefs.edit().putString("history",parking.save()).apply();
     }

@@ -13,6 +13,16 @@ import java.util.*;
 import static android.Manifest.permission.*;
 
 public class Hud extends Activity implements LocationListener {
+    static boolean foreground;
+    protected void onNewIntent(Intent i){
+        super.onNewIntent(i);
+        setTurnScreenOn(DriveService.waking());
+    }
+    protected void onPause(){
+        foreground=false;
+        setTurnScreenOn(false);
+        super.onPause();
+    }
     LocationManager gps;
     Panel panel;
     Location fix;
@@ -43,6 +53,7 @@ public class Hud extends Activity implements LocationListener {
     };
     public void onCreate(Bundle b){
         super.onCreate(b);
+        setTurnScreenOn(DriveService.waking());
         gps=getSystemService(LocationManager.class);
         power=(PowerMonitor)getApplication();
         openMap();
@@ -107,6 +118,7 @@ public class Hud extends Activity implements LocationListener {
     }
     public void onResume(){
         super.onResume();
+        foreground=true;
         if(Build.VERSION.SDK_INT>=31 && !isInPictureInPictureMode())
             setPictureInPictureParams(new PictureInPictureParams.Builder().setAutoEnterEnabled(false).build());
     }
@@ -296,7 +308,11 @@ public class Hud extends Activity implements LocationListener {
         public boolean onTouchEvent(MotionEvent e){
             if(e.getAction()==MotionEvent.ACTION_UP && !isInPictureInPictureMode() && scale>0){
                 float x=(e.getX()-ox)/scale,y=(e.getY()-oy)/scale;
-                if(batteryKey.contains(x,y)){
+                if(x>=374 && x<505 && y>=8 && y<=81){
+                    if(speed()>3)message("Ustawienia dostępne na postoju");
+                    else DriveService.settings(Hud.this);
+                }
+                else if(batteryKey.contains(x,y)){
                     if(speed()>3)message("Sprawdź postoje po zatrzymaniu");
                     else page=page<0?0:-1;
                 }

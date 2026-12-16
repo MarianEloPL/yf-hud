@@ -8,7 +8,7 @@ YF HUD to darmowa aplikacja na Androida, która zamienia starszy telefon w pozio
 
 Inspiracją do stworzenia aplikacji były urządzenia takie jak YanBox GTM 2. Jeśli masz już telefon z GPS, uchwyt i ładowarkę samochodową, możesz dać smartfonowi drugie życie. YF HUD działa bez abonamentu.
 
-**[Pobierz APK 0.7-beta (48 MiB)](https://github.com/MarianEloPL/yf-hud/releases/download/v0.7-beta/YF-HUD-0.7-beta.apk)** · [Wydanie i suma SHA-256](https://github.com/MarianEloPL/yf-hud/releases/tag/v0.7-beta) · [Historia zmian](CHANGELOG.md) · [Plan rozwoju](ROADMAP.md)
+**[Pobierz APK 0.8-beta (48 MiB)](https://github.com/MarianEloPL/yf-hud/releases/download/v0.8-beta/YF-HUD-0.8-beta.apk)** · [Wydanie i suma SHA-256](https://github.com/MarianEloPL/yf-hud/releases/tag/v0.8-beta) · [Historia zmian](CHANGELOG.md) · [Plan rozwoju](ROADMAP.md)
 
 Android 10 lub nowszy. Wersje testowe sprawdzano na realme RMX3521 z Androidem 14.
 
@@ -37,17 +37,17 @@ Zrzuty pochodzą z wersji testowych. Pływający pasek po prawej należy do oddz
 
 ## ⚙️ Automatyzacja
 
-**[Pobierz 4 makra dla MacroDroid](https://github.com/MarianEloPL/yf-hud/releases/download/v0.7-beta/YF-HUD.category)** · [Import krok po kroku, zrzuty i test na postoju](AUTOMATYZACJA.md)
+**Od wersji 0.8-beta automatyzacja jest wbudowana w YF HUD.** To krok w stronę niezależności od MacroDroid. Telefon może uruchamiać Yanosika i HUD po podłączeniu zasilania oraz po restarcie bez instalowania dodatkowej aplikacji do automatyzacji.
 
-Jeśli masz już makra YF, pomiń import. Pakiet zawiera całą kategorię „Mapy & Nawigacja”. Android rozpoznaje plik na telefonie testowym. Import na czystej instalacji czeka na potwierdzenie.
+Na postoju dotknij **zegara** i wybierz **Usługa Androida**. Funkcja wymaga ręcznego włączenia usługi ułatwień dostępu. Wyłącz wcześniej makra YF, żeby uniknąć podwójnego startu. [Konfiguracja, uprawnienia i test](AUTO.md).
 
-Z pomocą MacroDroid telefon może wybudzić ekran i uruchomić Yanosika oraz YF HUD po włączeniu zapłonu, potrząśnięciu lub restarcie urządzenia. Po 5 minutach od odłączenia zasilania ekran może się wygasić. Reakcja na zapłon wymaga gniazda, które odcina zasilanie po wyłączeniu samochodu.
+Jeśli wolisz dotychczasową konfigurację, możesz nadal korzystać z [pakietu czterech makr i instrukcji MacroDroid](AUTOMATYZACJA.md).
 
 ## 📱 Pierwsze uruchomienie
 
-1. Pobierz plik YF-HUD-0.7-beta.apk z [wydania na GitHubie](https://github.com/MarianEloPL/yf-hud/releases/tag/v0.7-beta). Otwórz go w telefonie. Jeżeli Android wymaga zgody na instalację z tego źródła, po instalacji możesz ją cofnąć.
+1. Pobierz plik YF-HUD-0.8-beta.apk z [wydania na GitHubie](https://github.com/MarianEloPL/yf-hud/releases/tag/v0.8-beta). Otwórz go w telefonie. Jeżeli Android wymaga zgody na instalację z tego źródła, po instalacji możesz ją cofnąć.
 2. Otwórz YF HUD i przyznaj dostęp do dokładnej lokalizacji podczas używania aplikacji. Włącz GPS i poczekaj na ustalenie pozycji na otwartej przestrzeni.
-3. Opcjonalnie zainstaluj [Yanosika](https://play.google.com/store/apps/details?id=pl.neptis.yanosik.mobi.android&hl=pl) i skonfiguruj [automatyczny start w MacroDroid](AUTOMATYZACJA.md).
+3. Opcjonalnie zainstaluj [Yanosika](https://play.google.com/store/apps/details?id=pl.neptis.yanosik.mobi.android&hl=pl) i skonfiguruj [automatyczny start](AUTO.md).
 
 Możesz też [zbudować aplikację w Windows](BUILD.md). APK podpisany lokalnym kluczem testowym nie przyjmie aktualizacji z kluczem publicznego wydania. Odinstalowanie usuwa lokalną historię postojów.
 

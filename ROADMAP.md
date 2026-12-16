@@ -1,6 +1,11 @@
 # Plan rozwoju
 
-Najbliższy cel to sprawdzenie ograniczeń prędkości podczas jazdy. Poniższe propozycje mogą się zmienić po testach.
+## Automatyzacja bez MacroDroid · 0.8-beta
+
+- [x] Przenieść obsługę startu, ruchu, mapy i wygaszania do [opcjonalnej usługi YF HUD](AUTO.md).
+- [x] Zachować układ ekranu jazdy i udostępnić ustawienia pod zegarem.
+- [ ] Porównać działanie po restarcie i po długim postoju na różnych telefonach.
+- [ ] Zmierzyć wpływ wykrywania przemieszczania na baterię.
 
 ## Testy wersji 0.7-beta
 

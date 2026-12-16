@@ -1,0 +1,3 @@
+<resources>
+ <string name="drive_description">Uruchamia Yanosika i HUD po podłączeniu zasilania lub restarcie. Może blokować ekran po 5 minutach i odczytać ekran Yanosika, aby kliknąć „Mapa” podczas startu. Dane ekranu nie są zapisywane ani wysyłane. Opcje znajdziesz pod zegarem HUD.</string>
+</resources>

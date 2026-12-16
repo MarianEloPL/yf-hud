@@ -12,7 +12,7 @@ function Invoke-BuildStep($exe) {
 }
 $out="build-"+[guid]::NewGuid().ToString('N').Substring(0,8)
 New-Item -ItemType Directory $out | Out-Null
-Invoke-BuildStep "$jdk/bin/javac.exe" -encoding UTF-8 -source 8 -target 8 -bootclasspath $jar -d $out Hud.java Speed.java Parking.java PowerMonitor.java RoadLimits.java
+Invoke-BuildStep "$jdk/bin/javac.exe" -encoding UTF-8 --release 8 -classpath $jar -d $out Hud.java Speed.java Parking.java PowerMonitor.java RoadLimits.java DriveService.java DriveState.java
 Invoke-BuildStep "$jdk/bin/jar.exe" cf "$out/classes.jar" -C $out pl
 Invoke-BuildStep "$jdk/bin/java.exe" -cp "$bt/lib/d8.jar" com.android.tools.r8.D8 --min-api 29 --lib $jar --output $out "$out/classes.jar"
 Invoke-BuildStep "$bt/aapt2.exe" compile --dir res -o "$out/res.zip"
@@ -22,7 +22,7 @@ try {Invoke-BuildStep "$jdk/bin/jar.exe" uf base.apk classes.dex} finally {Pop-L
 Invoke-BuildStep "$bt/zipalign.exe" -f 4 "$out/base.apk" "$out/aligned.apk"
 if ($Release) {
  if (!(Test-Path assets/roads.bin) -or !$env:YF_KEYSTORE -or !$env:YF_STOREPASS) { throw 'Release requires roads.bin, YF_KEYSTORE and YF_STOREPASS' }
- $apk='YF-HUD-0.7-beta.apk'
+ $apk='YF-HUD-0.8-beta.apk'
  Invoke-BuildStep "$jdk/bin/java.exe" -jar "$bt/lib/apksigner.jar" sign --ks $env:YF_KEYSTORE --ks-pass env:YF_STOREPASS --out $apk "$out/aligned.apk"
  Invoke-BuildStep "$jdk/bin/java.exe" -jar "$bt/lib/apksigner.jar" verify --verbose --print-certs $apk
  return

@@ -1,5 +1,7 @@
 # MacroDroid, Yanosik i YF HUD
 
+Od wersji 0.8-beta dostępna jest również [automatyzacja wbudowana w YF HUD](AUTO.md). Korzystaj z jednego sposobu naraz, aby aplikacje nie uruchamiały się podwójnie.
+
 **[Pobierz YF-HUD.category](https://github.com/MarianEloPL/yf-hud/releases/download/v0.7-beta/YF-HUD.category)** · [Zobacz zawartość pliku](macrodroid/YF-HUD.category)
 
 To opcjonalny pakiet czterech makr. Zawiera ustawienia automatyzacji wyeksportowane z MacroDroid 6.3.6 na realme RMX3521. Sam licznik GPS działa również bez MacroDroid.
